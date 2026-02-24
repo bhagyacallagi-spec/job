@@ -1,23 +1,22 @@
-import { MainLayout } from "@/components/layout";
 import { Card, Button, Input, Badge } from "@/components/ui";
 import SecondaryPanel from "@/components/SecondaryPanel";
 
 export default function Home() {
   return (
-    <MainLayout
-      title="Design System Foundation"
-      subtitle="A calm, intentional, and coherent design system for the Job Notification App. Built for serious B2C product experiences."
-      currentStep={1}
-      totalSteps={5}
-      status="in-progress"
-      secondaryPanel={<SecondaryPanel />}
-      checklistItems={[
-        { label: "UI Built", checked: true },
-        { label: "Logic Working", checked: true },
-        { label: "Test Passed", checked: false },
-        { label: "Deployed", checked: false },
-      ]}
-    >
+    <main className="min-h-[calc(100vh-64px)] bg-[#F7F6F3]">
+      <div className="w-full py-10 border-b border-[#E5E4E0] bg-white">
+        <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
+          <h1 className="font-serif text-4xl font-medium text-[#111111] tracking-tight">
+            Design System Foundation
+          </h1>
+          <p className="mt-3 text-lg text-[#6B6B6B] max-w-[720px]">
+            A calm, intentional, and coherent design system for the Job Notification App. Built for serious B2C product experiences.
+          </p>
+        </div>
+      </div>
+      <div className="max-w-[1400px] mx-auto px-6 lg:px-10 py-10">
+        <div className="flex gap-10">
+          <div className="flex-[0.7] min-w-0">
       {/* Primary Workspace Content */}
       <div className="space-y-10">
         {/* Component Showcase */}
@@ -242,6 +241,12 @@ export default function Home() {
           </div>
         </Card>
       </div>
-    </MainLayout>
+          </div>
+          <div className="flex-[0.3] min-w-0">
+            <SecondaryPanel />
+          </div>
+        </div>
+      </div>
+    </main>
   );
 }
